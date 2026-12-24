@@ -1,0 +1,29 @@
+{
+  "entities": [
+    {
+      "entity_id": "github_test_001",
+      "entity_type": "project",
+      "name": "GitHub Import Test",
+      "properties": {
+        "source": "github_test"
+      }
+    },
+    {
+      "entity_id": "github_test_002",
+      "entity_type": "tool",
+      "name": "OpenUltron GitHub",
+      "properties": {
+        "category": "AI"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "github_test_001",
+      "target_id": "github_test_002",
+      "relation_type": "uses",
+      "weight": 1.0,
+      "properties": {}
+    }
+  ]
+}
